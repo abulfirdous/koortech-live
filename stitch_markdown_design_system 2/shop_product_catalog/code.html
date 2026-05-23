@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop | Koor Tech - Engineered for the Summit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2e4",
+                    "on-tertiary-fixed": "#2b1701",
+                    "surface-container-high": "#eae7ea",
+                    "surface-tint": "#515f78",
+                    "tertiary-container": "#2b1701",
+                    "primary": "#000000",
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#c5c6cd",
+                    "on-surface": "#1b1b1d",
+                    "tertiary-fixed-dim": "#e7bf99",
+                    "platinum-gray": "#94A3B8",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#c4c7ca",
+                    "surface-container-lowest": "#ffffff",
+                    "summit-blue": "#007AFF",
+                    "surface-container-low": "#f5f3f5",
+                    "surface": "#fbf9fb",
+                    "outline": "#75777e",
+                    "tertiary-fixed": "#ffdcbd",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#303032",
+                    "deep-navy": "#0A192F",
+                    "on-primary-fixed-variant": "#39475f",
+                    "on-tertiary-container": "#9f7d5b",
+                    "on-primary-container": "#76849f",
+                    "secondary": "#5c5f62",
+                    "on-secondary-fixed": "#191c1f",
+                    "on-secondary-fixed-variant": "#44474a",
+                    "background": "#fbf9fb",
+                    "tertiary": "#000000",
+                    "primary-fixed-dim": "#b9c7e4",
+                    "secondary-fixed": "#e0e2e6",
+                    "surface-dim": "#dbd9db",
+                    "on-secondary-container": "#606366",
+                    "primary-container": "#0d1c32",
+                    "on-surface-variant": "#44474d",
+                    "secondary-container": "#dee0e4",
+                    "status-critical": "#EF4444",
+                    "surface-container-highest": "#e4e2e4",
+                    "primary-fixed": "#d6e3ff",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#efedef",
+                    "on-primary-fixed": "#0d1c32",
+                    "inverse-on-surface": "#f2f0f2",
+                    "surface-bright": "#fbf9fb",
+                    "error": "#ba1a1a",
+                    "success-green": "#10B981",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#1b1b1d",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#b9c7e4",
+                    "on-tertiary-fixed-variant": "#5d4124"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "section-gap": "80px",
+                    "base": "8px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Hanken Grotesk"],
+                    "stats-number": ["Hanken Grotesk"],
+                    "label-sm": ["JetBrains Mono"],
+                    "headline-lg": ["Hanken Grotesk"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "stats-number": ["18px", {"lineHeight": "1", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .product-card-hover:hover {
+            box-shadow: 0 10px 30px -10px rgba(10, 25, 47, 0.1);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 2px;
+        }
+        .zebra-table tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-summit-blue selection:text-white">
+<!-- TopNavBar -->
+<nav class="w-full sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-4">
+<a class="font-headline-lg text-headline-lg font-extrabold tracking-tight text-primary" href="#">Koor Tech</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-summit-blue transition-colors duration-200" href="#">Systems</a>
+<a class="font-label-sm text-label-sm text-summit-blue border-b-2 border-summit-blue pb-1" href="#">Components</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-summit-blue transition-colors duration-200" href="#">Peripherals</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-summit-blue transition-colors duration-200" href="#">Laptops</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-summit-blue transition-colors duration-200" href="#">Support</a>
+</div>
+<div class="flex items-center space-x-6">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-4 py-1.5 border border-outline-variant">
+<span class="material-symbols-outlined text-outline text-[20px]">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-[14px] w-48 font-body-md ml-2" placeholder="Search tech..." type="text"/>
+</div>
+<button class="material-symbols-outlined text-on-surface hover:text-summit-blue transition-all">person</button>
+<div class="relative">
+<button class="material-symbols-outlined text-on-surface hover:text-summit-blue transition-all">shopping_cart</button>
+<span class="absolute -top-2 -right-2 bg-summit-blue text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+</div>
+</div>
+</div>
+</nav>
+<main class="max-w-container-max mx-auto px-gutter py-8">
+<!-- Breadcrumbs & Title -->
+<header class="mb-10">
+<nav class="flex items-center space-x-2 text-outline font-label-sm text-label-sm mb-4">
+<a class="hover:text-primary" href="#">Home</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary">Shop</span>
+</nav>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="font-display-lg text-display-lg text-primary">Summit Hardware</h1>
+<p class="text-on-surface-variant max-w-2xl mt-2">Precision engineered components and custom systems designed for the absolute peak of performance. Filter by technical specifications below.</p>
+</div>
+<div class="flex items-center space-x-4 bg-white p-2 rounded-lg border border-outline-variant">
+<span class="font-label-sm text-label-sm text-outline px-2">Sort by</span>
+<select class="bg-transparent border-none font-label-sm text-label-sm text-primary focus:ring-0 cursor-pointer">
+<option>Newest Arrivals</option>
+<option>Price: Low to High</option>
+<option>Price: High to Low</option>
+<option>Rating: Top Rated</option>
+</select>
+</div>
+</div>
+</header>
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="col-span-12 md:col-span-3 space-y-8">
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant sticky top-24">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile">Filters</h3>
+<button class="text-summit-blue font-label-sm text-label-sm hover:underline">Clear All</button>
+</div>
+<!-- Filter Section: Price -->
+<div class="mb-8">
+<h4 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Price Range</h4>
+<div class="px-2">
+<input class="w-full h-1 bg-outline-variant rounded-lg appearance-none cursor-pointer accent-summit-blue" max="5000" min="0" step="100" type="range"/>
+<div class="flex justify-between mt-4">
+<div class="bg-white border border-outline-variant px-3 py-2 rounded text-[13px] font-label-sm">$0</div>
+<div class="bg-white border border-outline-variant px-3 py-2 rounded text-[13px] font-label-sm">$5000</div>
+</div>
+</div>
+</div>
+<!-- Filter Section: Brand -->
+<div class="mb-8">
+<h4 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Brand</h4>
+<div class="space-y-3">
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">Koor Signature</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input checked="" class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">ASUS ROG</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">NVIDIA</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">AMD</span>
+</label>
+</div>
+</div>
+<!-- Filter Section: CPU -->
+<div class="mb-8">
+<h4 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Processor</h4>
+<div class="space-y-3">
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">Intel Core i9</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">Intel Core i7</span>
+</label>
+<label class="flex items-center group cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-summit-blue focus:ring-summit-blue" type="checkbox"/>
+<span class="ml-3 font-body-md text-on-surface-variant group-hover:text-primary">AMD Ryzen 9</span>
+</label>
+</div>
+</div>
+<!-- Filter Section: RAM -->
+<div class="mb-2">
+<h4 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4">Memory (RAM)</h4>
+<div class="grid grid-cols-2 gap-2">
+<button class="border border-outline-variant py-2 font-label-sm text-label-sm hover:border-summit-blue hover:text-summit-blue transition-all">16GB</button>
+<button class="border border-summit-blue bg-summit-blue/5 py-2 font-label-sm text-label-sm text-summit-blue transition-all">32GB</button>
+<button class="border border-outline-variant py-2 font-label-sm text-label-sm hover:border-summit-blue hover:text-summit-blue transition-all">64GB</button>
+<button class="border border-outline-variant py-2 font-label-sm text-label-sm hover:border-summit-blue hover:text-summit-blue transition-all">128GB</button>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="col-span-12 md:col-span-9">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<article class="bg-white border border-outline-variant rounded-xl overflow-hidden flex flex-col product-card-hover transition-all duration-300">
+<div class="relative aspect-square bg-surface-container-low p-8 flex items-center justify-center group overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary text-white font-label-sm text-[10px] px-2 py-1 rounded">RTX 4090</span>
+</div>
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A ultra-high-end liquid-cooled gaming PC with transparent side panel showing glowing internal components in a pristine laboratory setting. The lighting is cold and clinical, emphasizing the brushed metal and sleek glass textures of the hardware. Minimalist background in shades of light gray and white with subtle blue highlights to match the Summit Blue brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf9rB-5eRD33ucC_hZ0XidlDL61opRXYdV50Wt6W32LVEfkf3mnc7fMfiZY4XTvR9UBS52EVgB_PoCTOhHnQ6DOh0tAfnMpRTsUcJY6ckweiny20k0MJqNwXKNbgdNEebz4a82csZN5alhCWXevjSi-KM-LHG_a6W2UoGf_LynsGJz-KbqA6e7tJGBiIE2afXyNxEk2B4cJpT7osu7vJVTpbjIffLnhvXQgxzgZlCVzIvwTDCi1AZ0fxUYsy8P1z8jUmJ61gaEf62_"/>
+<button class="absolute bottom-4 right-4 bg-white/90 backdrop-blur shadow-sm p-3 rounded-full opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 border border-outline-variant">
+<span class="material-symbols-outlined text-primary">visibility</span>
+</button>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center space-x-1 mb-2">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-outline font-label-sm text-[10px]">(48)</span>
+</div>
+<h3 class="font-headline-lg-mobile text-[20px] mb-2 leading-tight">Apex Predator Custom Build</h3>
+<p class="text-on-surface-variant font-body-md text-sm mb-6 flex-grow">Intel Core i9-14900K, 64GB DDR5, RTX 4090 24GB, 2TB Gen5 SSD.</p>
+<div class="flex items-center mb-6">
+<div class="w-2 h-2 rounded-full bg-success-green mr-2"></div>
+<span class="text-success-green font-label-sm text-[11px]">In Stock - Ships Today</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">$4,299.00</span>
+<button class="bg-primary text-white p-3 rounded hover:bg-summit-blue transition-colors flex items-center space-x-2">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="bg-white border border-outline-variant rounded-xl overflow-hidden flex flex-col product-card-hover transition-all duration-300">
+<div class="relative aspect-square bg-surface-container-low p-8 flex items-center justify-center group overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-platinum-gray text-white font-label-sm text-[10px] px-2 py-1 rounded">M3 MAX</span>
+</div>
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A modern professional laptop open on a minimalist wooden desk in a bright architectural studio. The screen shows complex technical blueprints. The lighting is soft and natural, coming from a large window off-camera, creating long, clean shadows. The aesthetic is clean, professional, and high-end, focusing on the precision manufacturing of the device." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo9j_0waqE-mrc6w7dIMOFU4Nz3MxTCnXMNq0p26B6z7f-A23A3jqxHWojGtbjNKdICL22Pd1tl8-Og9GQ1W1HzBcPS9kr8gMio5nGnmu9Fdi15wROrJ7uLMpEuMpfOntkcjfi5ddLGKmEqAli6Wx1cVSWEY-yOiGj8o9JFGfeFYeRalDy14_jKviV3PZ7OhtB1Y0KpmorYFR-vXgsNqdepfScBx0IhMOaziTjZ9GLJKFk9MAa2B2T4fsdU7hOkef4AG1_RmWXbScX"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center space-x-1 mb-2">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<span class="text-outline font-label-sm text-[10px]">(124)</span>
+</div>
+<h3 class="font-headline-lg-mobile text-[20px] mb-2 leading-tight">SummitBook Pro 16"</h3>
+<p class="text-on-surface-variant font-body-md text-sm mb-6 flex-grow">Apple M3 Max Chip, 36GB Unified Memory, 1TB SSD, Liquid Retina XDR.</p>
+<div class="flex items-center mb-6">
+<div class="w-2 h-2 rounded-full bg-amber-400 mr-2"></div>
+<span class="text-amber-400 font-label-sm text-[11px]">Low Stock - 3 Remaining</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">$3,499.00</span>
+<button class="bg-primary text-white p-3 rounded hover:bg-summit-blue transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="bg-white border border-outline-variant rounded-xl overflow-hidden flex flex-col product-card-hover transition-all duration-300">
+<div class="relative aspect-square bg-surface-container-low p-8 flex items-center justify-center group overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-summit-blue text-white font-label-sm text-[10px] px-2 py-1 rounded">HOT DEAL</span>
+</div>
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="Close up high-detail macro shot of a modern high-performance CPU with gold pins and intricate laser-etched branding. The processor rests on a clean, white surface reflecting a soft, cool studio light. The composition is geometric and sharp, highlighting the engineering precision of the component. The overall mood is futuristic and high-tech." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_7_cE0tuFO97YapThPHEpp0QQf2QTMhSzK9PEdfTeN_dSnja3a4MMNAKv1yLSlaPy90fGIQlQu4dBRJ08RzD9z_n6ibWynF0Pvsu4HLsTbfxZEwFtehMgbT2zV5rLug5WzorgTdz86w0p9VWWHhEymMhPLmcbs20YXJcOvGrN0CWeLFGp36cKJ_tCJ5QbsEx5YjAbg9gWlW-WR8qufWf9EXCI8QW3EfCRGEwl3zQuLimQMgoQoO3JhHr3mCH366696Me0tfaGMs8A"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center space-x-1 mb-2">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-outline font-label-sm text-[10px]">(215)</span>
+</div>
+<h3 class="font-headline-lg-mobile text-[20px] mb-2 leading-tight">Intel Core i9-14900K</h3>
+<p class="text-on-surface-variant font-body-md text-sm mb-6 flex-grow">Desktop Processor 24 cores (8 P-cores + 16 E-cores) up to 6.0 GHz.</p>
+<div class="flex items-center mb-6">
+<div class="w-2 h-2 rounded-full bg-success-green mr-2"></div>
+<span class="text-success-green font-label-sm text-[11px]">In Stock</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-status-critical line-through text-xs">$649.00</span>
+<span class="font-headline-lg text-headline-lg text-primary">$589.00</span>
+</div>
+<button class="bg-primary text-white p-3 rounded hover:bg-summit-blue transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="bg-white border border-outline-variant rounded-xl overflow-hidden flex flex-col product-card-hover transition-all duration-300">
+<div class="relative aspect-square bg-surface-container-low p-8 flex items-center justify-center group overflow-hidden">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A premium mechanical gaming keyboard with customizable RGB lighting and high-quality aluminum chassis. The shot is an angled perspective focusing on the depth of the keys and the soft glow of the Summit Blue backlighting against a clean, matte black surface. Professional lighting emphasizes the texture of the PBT keycaps and the industrial design of the frame." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF-adWOELDZJ1wRzM2OhClwNEstaMC4kzWrvuy_VcD5tErLXElEyPAGc0bWwkSgc4SQ4xGUQxwHYf3IhHTz7D-P3mCKwNO8XANgMHJMEV981Y0_PaeYc3haYybgjXvS1x9DQGyYQvjWr0csCHsZDFU6AGNz6YBQPKUkHyMFPT7UhJ5nElvu6olRlnir4eyRjIcWwv1rKPj99uaeWFd2hLYR-eqFJG6XoXerdGDFCFbEuRCai5Z64JeC-D3RF1mDuydRuHo6cTo7CzA"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center space-x-1 mb-2">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0.5;">star_half</span>
+</div>
+<span class="text-outline font-label-sm text-[10px]">(89)</span>
+</div>
+<h3 class="font-headline-lg-mobile text-[20px] mb-2 leading-tight">Tactile Pro MK-2</h3>
+<p class="text-on-surface-variant font-body-md text-sm mb-6 flex-grow">Mechanical RGB Gaming Keyboard, Gateron Brown Switches, Aircraft-grade Aluminum.</p>
+<div class="flex items-center mb-6">
+<div class="w-2 h-2 rounded-full bg-success-green mr-2"></div>
+<span class="text-success-green font-label-sm text-[11px]">In Stock</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">$189.00</span>
+<button class="bg-primary text-white p-3 rounded hover:bg-summit-blue transition-colors">
+<span class="material-symbols-outlined text-[20px]">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 5 -->
+<article class="bg-white border border-outline-variant rounded-xl overflow-hidden flex flex-col product-card-hover transition-all duration-300">
+<div class="relative aspect-square bg-surface-container-low p-8 flex items-center justify-center group overflow-hidden">
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="An ergonomic high-end wireless gaming mouse with a sleek carbon fiber texture and ultra-lightweight honeycomb shell. The mouse is positioned on a clean white desk mat. Soft, cool-toned studio lighting creates precise highlights on the curved surfaces of the hardware. The aesthetic is extremely clean, modern, and performance-focused." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvGSCwY0oOOCGJJRiXWP_rTp5ppgb5xjZuz7i3kQvOdd7tc5b8DdNcTZeOP5cg0ahxGNfiGkg2MDALFpflhANfmyu9sSh9LA3aH8n6eH9UyDneEvdJxUF3lk-eticXOyLfF7gjvGLjnmF_essg6QY7n8wMQQ3XKpAPDKtNi7r5yPhIv-Lcoo7wfhJoI_AH6cQaqtPot7SaiJgVtgiYlWlNpUiSuIN3x6Bv11vl4fQz7iH2Gpss7Y6PJUobPzASE7kyP4RCu72yXXHf"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center space-x-1 mb-2">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<span class="text-outline font-label-sm text-[10px]">(56)</span>
+</div>
+<h3 class="font-headline-lg-mobile text-[20px] mb-2 leading-tight">Velocity Ultra Wireless</h3>
+<p class="text-on-surface-variant font-body-md text-sm mb-6 flex-grow">26K DPI Optical Sensor, 68g Lightweight Design, 100hr Battery Life.</p>
+<div class="flex items-center mb-6">
+<div class="w-2 h-2 rounded-full bg-status-critical mr-2"></div>
+<span class="text-status-critical font-label-sm text-[11px]">Out of Stock</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">$129.00</span>
+<button class="bg-outline text-white p-3 rounded cursor-not-allowed" disabled="">
+<span class="material-symbols-outlined text-[20px]">notifications_active</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Product Card 6 -->
+<article class="bg-white border border-outline-variant rounded-xl overflow-hidden flex flex-col product-card-hover transition-all duration-300">
+<div class="relative aspect-square bg-surface-container-low p-8 flex items-center justify-center group overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-summit-blue text-white font-label-sm text-[10px] px-2 py-1 rounded">PRE-ORDER</span>
+</div>
+<img class="w-full h-full object-contain mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A powerful creative workstation laptop with a 4K OLED display showing vibrant color-grading software. The laptop is situated in a high-end designer's studio with minimalist furniture and architectural models in the background. The mood is creative, sophisticated, and elite, using a high-contrast white and black color palette with Summit Blue highlights on the keyboard backlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuChTyhJrrbX82GnpGUJWXaSiWiV9URLQssgSbDrAh79v-1sfZ7THLg-juGm_9K51i5x0C78SdboW04UXM-jRnxTgnxs0mHZQyWK5YvttE-tKveQC-OnQr5hJtGIgtrhbbStBmnq6rsvWP4j4vrSe_gOUTex_w2xE0q6vGmpy36nowFtkmIa8Uzrl_ePfkycLF2l0YlM_SUbA-HUSxQSl5WmWq_VTAv1kfP-5oqBFj2QfzuyLT2Kg-N7hLQC938Fnu53z63Aovga1t_F"/>
+</div>
+<div class="p-6 flex-grow flex flex-col">
+<div class="flex items-center space-x-1 mb-2">
+<div class="flex text-amber-400">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-outline font-label-sm text-[10px]">(32)</span>
+</div>
+<h3 class="font-headline-lg-mobile text-[20px] mb-2 leading-tight">Visionary X Workstation</h3>
+<p class="text-on-surface-variant font-body-md text-sm mb-6 flex-grow">AMD Ryzen 9 7945HX, 128GB RAM, Dual 2TB RAID 0 SSD, RTX 5000 Ada.</p>
+<div class="flex items-center mb-6">
+<div class="w-2 h-2 rounded-full bg-summit-blue mr-2"></div>
+<span class="text-summit-blue font-label-sm text-[11px]">Releases Next Month</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-headline-lg text-headline-lg text-primary">$5,199.00</span>
+<button class="bg-summit-blue text-white px-6 py-3 rounded font-label-sm text-label-sm hover:opacity-90 transition-all">Pre-Order</button>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex items-center justify-center space-x-2">
+<button class="w-10 h-10 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded border border-primary bg-primary text-white font-label-sm text-label-sm">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-all font-label-sm text-label-sm">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-all font-label-sm text-label-sm">3</button>
+<span class="px-2 text-outline">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-all font-label-sm text-label-sm">12</button>
+<button class="w-10 h-10 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Technical Spec Comparison Table (Showcase) -->
+<section class="mt-section-gap">
+<div class="mb-8">
+<h2 class="font-headline-lg text-headline-lg text-primary">Summit Tier Comparison</h2>
+<p class="text-on-surface-variant mt-2">Evaluate our flagship components side-by-side.</p>
+</div>
+<div class="overflow-x-auto rounded-xl border border-outline-variant">
+<table class="w-full text-left zebra-table border-collapse">
+<thead>
+<tr class="bg-surface-container-high border-b border-outline-variant">
+<th class="p-6 font-label-sm text-label-sm uppercase tracking-widest text-primary">Component</th>
+<th class="p-6 font-label-sm text-label-sm uppercase tracking-widest text-primary text-center">Peak Clock</th>
+<th class="p-6 font-label-sm text-label-sm uppercase tracking-widest text-primary text-center">Architecture</th>
+<th class="p-6 font-label-sm text-label-sm uppercase tracking-widest text-primary text-center">TDP</th>
+<th class="p-6 font-label-sm text-label-sm uppercase tracking-widest text-primary text-right">MSRP</th>
+</tr>
+</thead>
+<tbody class="font-label-sm text-label-sm">
+<tr>
+<td class="p-6 text-primary font-bold">Koor Peak Master i9</td>
+<td class="p-6 text-center">6.0 GHz</td>
+<td class="p-6 text-center">Raptor Lake Refresh</td>
+<td class="p-6 text-center">253W</td>
+<td class="p-6 text-right">$589.00</td>
+</tr>
+<tr>
+<td class="p-6 text-primary font-bold">Ryzen Summit 9 7950X</td>
+<td class="p-6 text-center">5.7 GHz</td>
+<td class="p-6 text-center">Zen 4</td>
+<td class="p-6 text-center">170W</td>
+<td class="p-6 text-right">$549.00</td>
+</tr>
+<tr>
+<td class="p-6 text-primary font-bold">Koor Elite RTX 4090</td>
+<td class="p-6 text-center">2.52 GHz</td>
+<td class="p-6 text-center">Ada Lovelace</td>
+<td class="p-6 text-center">450W</td>
+<td class="p-6 text-right">$1,699.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap bg-surface-container-low border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-gutter py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<a class="font-headline-lg text-headline-lg font-bold text-primary" href="#">Koor Tech</a>
+<p class="mt-4 text-on-surface-variant font-body-md text-sm leading-relaxed">Engineered for those who refuse to compromise. We build the hardware that powers the next generation of pioneers.</p>
+<div class="mt-6 flex space-x-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-summit-blue hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-[20px]">public</span></a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-summit-blue hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-[20px]">share</span></a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-summit-blue hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-[20px]">mail</span></a>
+</div>
+</div>
+<div>
+<h5 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-6">Hardware</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Custom Systems</a></li>
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Graphics Cards</a></li>
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Processors</a></li>
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Memory Solutions</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-6">Support</h5>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Technical Support</a></li>
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Warranty Info</a></li>
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Store Locator</a></li>
+<li><a class="text-on-surface-variant hover:text-summit-blue font-body-md text-sm transition-all" href="#">Order Tracking</a></li>
+</ul>
+</div>
+<div>
+<h5 class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-6">Newsletter</h5>
+<p class="text-on-surface-variant font-body-md text-sm mb-4">Get first access to new releases and technical updates.</p>
+<div class="flex">
+<input class="bg-white border border-outline-variant border-r-0 px-4 py-2 w-full font-body-md text-sm focus:ring-1 focus:ring-summit-blue focus:outline-none" placeholder="Email address" type="email"/>
+<button class="bg-primary text-white px-4 py-2 hover:bg-summit-blue transition-colors font-label-sm text-label-sm">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter py-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center text-outline font-label-sm text-[11px]">
+<p>© 2024 Koor Tech. Engineered for the Summit.</p>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-all" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-all" href="#">Cookie Settings</a>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interaction for range slider value display (simplified)
+        const range = document.querySelector('input[type="range"]');
+        if (range) {
+            range.addEventListener('input', (e) => {
+                // Here we would typically update a UI element with the value
+                console.log(`Current max price: $${e.target.value}`);
+            });
+        }
+
+        // Add subtle parallax effect to images on hover
+        document.querySelectorAll('.product-card-hover').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const img = card.querySelector('img');
+                const rect = card.getBoundingClientRect();
+                const x = (e.clientX - rect.left) / rect.width - 0.5;
+                const y = (e.clientY - rect.top) / rect.height - 0.5;
+                img.style.transform = `scale(1.05) translate(${x * 10}px, ${y * 10}px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                const img = card.querySelector('img');
+                img.style.transform = `scale(1) translate(0, 0)`;
+            });
+        });
+    </script>
+</body></html>
